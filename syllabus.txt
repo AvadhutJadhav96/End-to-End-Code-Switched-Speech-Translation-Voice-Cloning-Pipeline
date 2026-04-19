@@ -1,0 +1,2 @@
+This speech understanding course covers stochastic processes, cepstrum analysis, spectrograms, hidden markov models, and phoneme recognition.
+We will study fourier transforms, dynamic time warping, and logit bias.
