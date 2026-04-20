@@ -40,3 +40,6 @@ Ensure all dependencies are installed via `pip install -r requirements.txt`.
 Run the main pipeline:
 ```bash
 python pipeline.py
+
+
+Note on Output Duration: The final synthesized audio (output_LRL_cloned.wav) is naturally shorter than the 10-minute source. Whisper strips non-speech dead air, and our Inverse DTW prosody mapping conforms the professor's pitch to the synthetic timeline to prevent severe robotic time-stretching artifacts, resulting in a condensed, fluent ~2:40 output

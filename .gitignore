@@ -1,6 +1,5 @@
 .venv/
 __pycache__/
-tmpdir/
 cookies.txt
 base_tts.wav
 denoised_segment.wav
